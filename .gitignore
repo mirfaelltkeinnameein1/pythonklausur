@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv
+venv/
+uv.lock
+
+# PyCharm
+.idea/
+
+# Exercises
+exercises/
+/archive/
+
+# credentials
+.env
+
+mysolution
+
